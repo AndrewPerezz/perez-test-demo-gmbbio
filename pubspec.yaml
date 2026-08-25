@@ -64,7 +64,7 @@ dependencies:
   gotrue: 2.12.0
   hive: 2.2.3
   http: 1.4.0
-  intl: 0.20.2
+  intl: 0.20.3
   json_path: 0.7.2
   just_audio: ^0.10.4
   mapbox_search: 4.2.2
